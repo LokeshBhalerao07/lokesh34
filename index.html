@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Lokesh Ishwar Bhalerao, a first-year B.Tech CSE (AI) student.">
+  <title>Lokesh Ishwar Bhalerao | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Lokesh Bhalerao</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Home / Hero ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>
+            Welcome to My Portfolio
+            <span class="hero-name">Lokesh Ishwar Bhalerao</span>
+          </h1>
+          <p class="hero-intro">
+            First-year B.Tech CSE (AI) student at Alard University, Pune. I love coding,
+            problem solving and turning ideas into simple, useful projects.
+          </p>
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+        </div>
+        <img class="hero-image" src="images/profile.jpg" alt="Profile photo of Lokesh Ishwar Bhalerao" width="220" height="220">
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            Hello! I'm Lokesh Ishwar Bhalerao, a curious and hard-working first-year
+            engineering student who loves turning ideas into working projects.
+          </p>
+          <p>
+            <strong>Education:</strong> B.Tech in Computer Science and
+            Engineering (Artificial Intelligence) at Alard University, Pune.
+            I completed my higher secondary education at M.J. College, Jalgaon.
+          </p>
+          <p>
+            <strong>Interests:</strong> web development, programming in Python
+            and C, and solving logical problems.
+          </p>
+          <p>
+            <strong>Career goal:</strong> to become a skilled software engineer
+            and build technology that makes everyday life easier.
+          </p>
+        </div>
+        <img class="about-image" src="images/about.svg" alt="Illustration for the About Me section" width="400" height="260">
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="skill-name">HTML</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">{ }</span>
+            <span class="skill-name">CSS</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">Py</span>
+            <span class="skill-name">Python</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">C</span>
+            <span class="skill-name">C Programming</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">&#128172;</span>
+            <span class="skill-name">Communication</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <img src="images/project1.svg" alt="Preview of the Personal Portfolio Website project" width="400" height="260">
+            <div class="project-info">
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive multi-section website built with HTML5 and CSS3 using Flexbox and Grid.</p>
+              <a href="#" class="btn btn-outline">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="images/project2.svg" alt="Preview of the Student Marks Calculator project" width="400" height="260">
+            <div class="project-info">
+              <h3>Student Marks Calculator</h3>
+              <p>A C program that takes marks for several subjects and works out the total, percentage and grade.</p>
+              <a href="#" class="btn btn-outline">View Project</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+
+        <div class="contact-info">
+          <h2 class="section-title">Contact</h2>
+          <ul>
+            <li><span aria-hidden="true">&#128100;</span> Lokesh Ishwar Bhalerao</li>
+            <li><span aria-hidden="true">&#9993;</span> <a href="mailto:lokeshbhlerav@gmail.com">lokeshbhlerav@gmail.com</a></li>
+            <li><span aria-hidden="true">&#128205;</span> Hinjewadi, Pune, Maharashtra</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div>
+            <label class="sr-only" for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Full Name" autocomplete="name" required>
+          </div>
+          <div>
+            <label class="sr-only" for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Email Address" autocomplete="email" required>
+          </div>
+          <div class="full">
+            <label class="sr-only" for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+          </div>
+          <div class="full">
+            <label class="sr-only" for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn full">Submit</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Lokesh Ishwar Bhalerao. All rights reserved.</p>
+      <ul class="social-links">
+        <li><a href="https://www.linkedin.com/in/lokesh-bhalerao-47b074293" target="_blank" rel="noopener" aria-label="LinkedIn">in</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
